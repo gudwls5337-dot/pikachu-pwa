@@ -6,7 +6,7 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 
 module.exports = {
   entry: {
-    main: './src/resources/js/main_online.js',
+    main: './src/resources/js/offline_version_js/main.js',
     ko: './src/ko/ko.js',
     main_replay: './src/resources/js/replay/main_replay.js',
     main_update_history:
@@ -43,6 +43,8 @@ module.exports = {
           from: 'resources/assets/**/*.+(json|png|mp3|wav)',
         },
         { from: 'src/index.html', to: 'index.html' },
+        { from: 'src/manifest.json', to: 'manifest.json' },
+        { from: 'src/service-worker.js', to: 'service-worker.js' },
       ],
     }),
     new MiniCssExtractPlugin({
