@@ -1,4 +1,3 @@
-dist/
 node_modules/
 firebase_config.js
 quick_match_server_url.js

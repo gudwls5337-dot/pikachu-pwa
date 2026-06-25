@@ -1,0 +1,40 @@
+{
+  "name": "피카츄 배구",
+  "short_name": "배구",
+  "description": "1997년 추억의 윈도우 게임 피카츄 배구를 웹으로",
+  "start_url": "/pikachu-pwa/",
+  "scope": "/pikachu-pwa/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "resources/assets/images/IDI_PIKAICON-0.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "resources/assets/images/IDI_PIKAICON-0.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "resources/assets/images/IDI_PIKAICON-0.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "resources/assets/images/screenshot.png",
+      "sizes": "1728x1216",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "categories": ["games"]
+}
